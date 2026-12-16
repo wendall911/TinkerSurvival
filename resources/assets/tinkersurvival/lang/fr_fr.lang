@@ -1,0 +1,141 @@
+# Creative Tabs
+
+itemGroup.tinkersurvival=Tinker Survival
+
+# Items
+
+item.rock_stone.name=Caillou
+item.rock_andesite.name=Caillou d'andésite
+item.rock_diorite.name=Caillou de diorite
+item.rock_granite.name=Caillou de granite
+
+item.grass_fiber.name=Fibres végétales
+item.grass_string.name=Ficelle végétale
+item.flint_shard.name=Éclat de silex
+
+item.crude_knife.name=Couteau brut
+item.crude_hatchet.name=Hachette brute
+item.crude_saw.name=Scie brute
+item.crude_saw_blade.name=Lame de scie brute
+item.knife.name=Couteau
+item.knife.desc=Pour couper des trucs.
+item.saw.name=Scie
+item.saw.desc=Pour couper du bois !
+
+item.reinforced_wool_helmet.name=Casque en laine renforcée
+item.reinforced_wool_chestplate.name=Plastron en laine renforcée
+item.reinforced_wool_leggings.name=Jambières en laine renforcée
+item.reinforced_wool_boots.name=Bottes en laine renforcée
+item.reinforced_jelled_slime_helmet.name=Casque en slime renforcé
+item.reinforced_jelled_slime_chestplate.name=Plastron en slime renforcé
+item.reinforced_jelled_slime_leggings.name=Jambières en slime renforcées
+item.reinforced_jelled_slime_boots.name=Bottes en slime renforcées
+
+item.bandages.name=Bandages
+item.cloth.name=Tissu
+item.crude_bandages.name=Bandages bruts
+item.ointment.name=Onguent
+item.plant_paste.name=Pâte de plantes
+item.wooden_cup.name=Mystérieux gobelet en bois
+
+# Blocks
+
+tile.loose_rock.stone.name=Pierres éparses (pierre)
+tile.loose_rock.andesite.name=Pierres éparses (andésite)
+tile.loose_rock.diorite.name=Pierres éparses (diorite)
+tile.loose_rock.granite.name=Pierres éparses (granite)
+
+# JEI
+
+jei.description.rock=Les cailloux se trouvent à même le sol. Utilisés avec le couteau dans une table de fabrication, ils donnent des éclats de silex.
+jei.description.grass_fiber=Les fibres végétales sont lâchées en cassant de l'herbe avec un couteau. Elles servent à fabriquer de la ficelle végétale pour les outils, et de la pâte de plantes pour l'onguent des bandages.
+jei.description.stick=Les bâtons sont lâchés par les feuilles. Utiliser n'importe quel couteau double les chances d'obtenir un bâton.
+jei.description.flint_shard=Les éclats de silex s'obtiennent en frappant du silex contre n'importe quelle surface rocheuse. Attaquez un bloc de type pierre avec du silex et il pourrait se fendre en deux éclats de silex.
+
+# Tooltips
+tooltip.uselessTool1=Cet outil ne peut rien miner !
+tooltip.uselessTool2=Ne peut servir qu'à la fabrication.
+tooltip.uselessHoe1=Cette houe ne peut rien labourer !
+tooltip.uselessWeapon1=Cette arme frappe comme une nouille molle !
+tooltip.uselessBow1=La corde de cet arc a cassé !
+tooltip.uselessArmor1=Taille Axiom : XXXL. Ne vous ira probablement pas.
+tooltip.cxp=Artisanal
+
+# Messages
+message.notice=Information
+message.warning=Avertissement
+message.wrong_tool=Outil requis : %s.
+message.wrong_tool2=Hmm... %s ?
+message.tool_broke=Votre outil (%s) s'est brisé.
+message.spawn_set=Pas fatigué, mais point d'apparition défini !
+
+# Tool classes (shown in messages)
+tinkersurvival.toolclass.pickaxe=pioche
+tinkersurvival.toolclass.axe=hache
+tinkersurvival.toolclass.shovel=pelle
+tinkersurvival.toolclass.hoe=houe
+tinkersurvival.toolclass.sword=épée
+tinkersurvival.toolclass.shears=cisailles
+tinkersurvival.toolclass.bow=arc
+tinkersurvival.toolclass.wrench=clé
+tinkersurvival.toolclass.hammer=marteau
+tinkersurvival.toolclass.mattock=houe-pioche
+
+# Potion Effects
+potion.stopbleeding=Arrêt des saignements
+potion.zombieessence=Essence de zombie
+
+# Constructs Armory
+material.jelledslime.name=Slime gélifié
+material.jelledslime.prefix=%s en slime gélifié
+material.wool.name=Laine
+material.wool.prefix=%s en laine
+modifier.insulated_armor.name=Isolé
+modifier.insulated_armor.desc=Ajoute un modificateur de chauffage de +1 à une pièce d'armure. Non cumulable.
+modifier.chilling_armor.name=Réfrigérant
+modifier.chilling_armor.desc=Ajoute un modificateur de refroidissement de -1 à une pièce d'armure. Non cumulable.
+
+# Advancements
+advancements.tinkersurvival.crude_knife.desc=Votre premier couteau. Il n'a pas l'air très tranchant, mais vous pourrez peut-être couper un peu d'herbe avec.
+advancements.tinkersurvival.crude_hatchet.desc=La hachette brute vous permet de récolter du bois et d'autres matériaux de base.
+advancements.tinkersurvival.crude_saw.desc=Scie les bûches en planches et les planches en bâtons si c'est activé dans la configuration de TinkerSurvival. Sinon, ne fait rien.
+advancements.tinkersurvival.flint_shard.desc=Obtenez du silex en creusant le gravier à mains nues. Puis fracassez le silex contre une surface rocheuse (clic droit, p. ex. sur de la pierre) pour obtenir deux éclats de silex. Attention, ils sont coupants !
+advancements.tinkersurvival.getting_wood.title=Récolter du bois
+advancements.tinkersurvival.getting_wood.desc=J'ai du bois.
+advancements.tinkersurvival.grass_string.desc=Si vous l'utilisez pour fabriquer un pantalon, il fera un bruit de bip quand vous marchez... BIIIP
+advancements.tinkersurvival.rock.title=J'ai trouvé un caillou...
+advancements.tinkersurvival.rock.desc=Ils traînent par terre ou s'obtiennent en creusant la terre à mains nues. Ça ne semble servir à rien... peut-être qu'avec quatre ?
+advancements.tinkersurvival.root.desc=Recettes de Tinker Survival. Conseil : commencez par creuser un peu de gravier !
+advancements.tinkersurvival.stenciltable.desc=Pour fabriquer des pochoirs.
+advancements.tinkersurvival.stick.title=Une situation « collante ».
+advancements.tinkersurvival.stick.desc=Vous trouverez peut-être des bâtons si vous allez frapper des feuilles. Les bâtons et les pierres peuvent me briser les os, mais les mots me feront... aussi mal, parce que tout le monde se soucie des mots qu'on lui jette à la figure.
+advancements.tinkersurvival.toolforge.desc=Fabriquons des outils encore plus raffinés.
+
+# Configuration
+tools=Outils
+MOD_TOOL_WHITELIST.tooltip=Liste des mods dont les outils fonctionneront toujours. Les outils de tous les autres mods deviendront des nouilles molles.
+TOOLS_WHITELIST.tooltip=Liste d'outils individuels qui fonctionneront toujours. Format : typeoutil-idmod:objet
+armor=Armure
+MOD_ARMOR_WHITELIST.tooltip=Liste des mods dont l'armure fonctionnera toujours et pourra être fabriquée. Toutes les autres armures de mods ne pourront ni être équipées ni fabriquées.
+ARMOR_WHITELIST.tooltip=Liste de pièces d'armure individuelles qui fonctionneront toujours. Format : idmod:objet
+ARMOR_TEMP_MODIFIERS.tooltip=Liste de toutes les armures avec des modificateurs de température. Format : idmod:objet=modificateur
+INSULATED_MODIFIER.tooltip=Valeur du modificateur d'isolation en laine de Construct's Armory.
+CHILLING_MODIFIER.tooltip=Valeur du modificateur de refroidissement en slime gélifié de Construct's Armory.
+balance=Équilibrage
+ENABLE_ROCKGEN.tooltip=Active la génération de tas de cailloux en surface. Par défaut : true
+ROCKGEN_CHANCE.tooltip=Probabilité qu'un caillou apparaisse en surface. Par défaut : 1.0D (= 100 %)
+ENABLE_ROCK_FROM_DIRT.tooltip=Active le lâcher de cailloux en récoltant de la terre. (par défaut : false)
+ROCK_FROM_DIRT_CHANCE.tooltip=Probabilité qu'un caillou soit lâché en récoltant de la terre à mains nues. Par défaut : 0.4 (= 40 %)
+FLINT_CHANCE.tooltip=Probabilité de réussir à tailler le silex. Par défaut : 60 % - 0.6D
+GRASS_FIBER_CHANCE.tooltip=Probabilité que l'herbe haute lâche des fibres végétales. Par défaut : 60 % - 0.6D. Les couteaux sont 40 % plus efficaces.
+HEAL_RATE.tooltip=Taux de soin des bandages. Les bandages bruts sont 50 % moins efficaces.
+SLOW_DOWN_MULTIPLIER.tooltip=Option pour ajuster le ralentissement en cas de mauvais outil. Par défaut : 1.0
+features=Fonctionnalités de jeu
+NO_GRIEFING.tooltip=Empêche les Endermen de détruire les blocs, sérieusement Notch.
+GRIEFING_WHITELIST.tooltip=Bon, j'adore les Endermen, qu'ils ramassent ces trucs. Si NO_GRIEFING=true
+NO_SLEEPING.tooltip=Je pleure jusqu'à m'endormir le soir...
+SLOW_DOWN_DIRT_PUNCHING.tooltip=Inclut la terre dans le ralentissement du minage à mains nues. Par défaut : true
+ENABLE_SAW.tooltip=Active la scie pour fabriquer des planches. Par défaut : true
+FORCE_SAW_FOR_PLANKS.tooltip=Retire les recettes de planches et de bâtons du jeu, qui ne se fabriquent plus qu'avec la scie. Par défaut : true
+client=Client
+ENABLE_FAIL_SOUND.tooltip=Active le son d'échec en cas de mauvais outil.
